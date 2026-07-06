@@ -1,0 +1,9 @@
+result
+result-*
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
+*.egg-info/
+.pre-commit-config.yaml
